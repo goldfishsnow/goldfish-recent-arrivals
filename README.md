@@ -43,4 +43,4 @@
 
 现行契约将来源标为 **待确认（unconfirmed）**：原说明书提到界面与规则接近AI-02最近入库，但尚无充分代码来源说明。本次没有将其改判完全原创，也没有新增许可证。见[来源与许可状态](docs/LICENSE-STATUS.md)。仓库保持私有，公开须另行审查和批准。
 
-[集中归档仓库](https://github.com/goldfishsnow/obsidian-self-plugins)继续保留固定身份、源码与运行文件证据。本仓库只首次独立发布0.1.2；全局仓库映射和双仓持续交付完成门尚未接入，不宣称自动更新。
+[集中归档仓库](https://github.com/goldfishsnow/obsidian-self-plugins)继续保留固定身份、源码与运行文件证据。既有0.1.2固定版不变；已接入[双仓固定版本交付规范](https://github.com/goldfishsnow/obsidian-self-plugins/blob/main/docs/PROJECT-DELIVERY.md)及集中身份映射。后续经批准交付时须保存本次远端检查报告，并分别记录本机升级和真实运行证据；不宣称自动更新或发布。
