@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "vaultId": "goldfish",
+  "pluginId": "goldfish-recent-arrivals",
+  "version": "0.1.2",
+  "tag": "goldfish/goldfish-recent-arrivals/v0.1.2",
+  "retainedAt": "2026-10-13T15:21:22-04:00",
+  "source": {
+    "commitSha": "520741158fa7c1041bce00377bb58b563a2fb47b",
+    "archiveRelativePath": "goldfish/goldfish-recent-arrivals",
+    "contentSha256": "1b8d11cf59623204db701ab31f892863a26ec10178a3515068a5a39e578a4a05",
+    "files": [
+      {
+        "path": "CHANGELOG.md",
+        "sha256": "ba3f91b08ee0632fe27e4b0a6bd0edea7e46588940e9805ceaf3a5e61c85378e"
+      },
+      {
+        "path": "manifest.json",
+        "sha256": "ea71ec5c68c89ecbfc171bab7ab92bcc7dd771b8dbe87567cb33463198b808c2"
+      },
+      {
+        "path": "package.json",
+        "sha256": "761c5b4b90901a8b95922003637abcaedc38fb3932354324e13b9b39d3e7d8e2"
+      },
+      {
+        "path": "src/plugin.js",
+        "sha256": "84ecd2c1f4b43054697786eda9815674e9c34f7e69c18df650e48dce176a1de9"
+      },
+      {
+        "path": "styles.css",
+        "sha256": "749a643171cb5b3b0b896efcc9cd3fa151c33c41c85bac40d7c7603e60d37c78"
+      },
+      {
+        "path": "tests/recent-arrivals.test.cjs",
+        "sha256": "c25be0cb855353a81263443361ce0e1c1f2f6c925bc4941be77280a6affb3fa2"
+      },
+      {
+        "path": "tools/build.js",
+        "sha256": "484a09a2a463e7d30afb5f28c0567dc42406ac4749e8fad195706504a6bda57a"
+      },
+      {
+        "path": "说明书.md",
+        "sha256": "3d269a6707f79e534f02fa89780b2bb5f1f5ac4fb38ad57ee8e245c0a5da1108"
+      }
+    ]
+  },
+  "runtime": {
+    "archiveRelativePath": "runtime/goldfish/goldfish-recent-arrivals/0.1.2",
+    "contentSha256": "12dc08315239012d0698a87dadd1f8226a8ee96d4f02527682872a76fe2e4b41",
+    "files": [
+      {
+        "path": "main.js",
+        "sha256": "84ecd2c1f4b43054697786eda9815674e9c34f7e69c18df650e48dce176a1de9",
+        "size": 19454
+      },
+      {
+        "path": "manifest.json",
+        "sha256": "ea71ec5c68c89ecbfc171bab7ab92bcc7dd771b8dbe87567cb33463198b808c2",
+        "size": 319
+      },
+      {
+        "path": "styles.css",
+        "sha256": "749a643171cb5b3b0b896efcc9cd3fa151c33c41c85bac40d7c7603e60d37c78",
+        "size": 6108
+      }
+    ],
+    "origin": "installed-runtime-byte-matched-canonical-dev",
+    "sourceFileMapping": {
+      "main.js": "src/plugin.js"
+    }
+  },
+  "assessment": {
+    "userExperience": "not-assessed",
+    "stability": "unclassified",
+    "realObsidianRuntime": "not-verified",
+    "settingsCompatibility": "not-verified",
+    "crossDevice": "not-verified"
+  },
+  "requirements": {
+    "minAppVersion": "1.4.0",
+    "isDesktopOnly": true,
+    "externalRuntime": [
+      "Obsidian宿主API；本轮仅留存和工程/下载校验，未执行安装、回退或设置迁移。",
+      "仅桌面；页眉说明书/复制身份动作依赖Goldfish内03-插件/runtime/goldfish-main-page-actions.js，该共享模块属于库环境而非单插件安装目录；缺失时这些动作不可用，插件有明确提示。"
+    ],
+    "buildProfile": "none",
+    "npmModulesIncluded": false,
+    "externalRuntimeFiles": [
+      {
+        "path": "03-插件/runtime/goldfish-main-page-actions.js",
+        "sha256": "0feb90566dad4802c6f13a3e8c505381245d9fb889696a1c67ecad9a18ee0ba3",
+        "included": false,
+        "scope": "shared-vault-environment"
+      }
+    ]
+  },
+  "settings": {
+    "included": false,
+    "defaultRollback": "preserve-current-settings",
+    "note": "设置格式兼容性未验证；实际回退须先核对，并保留当前源码与运行包。"
+  },
+  "assetNames": [
+    "goldfish-recent-arrivals-0.1.2-runtime.zip",
+    "goldfish-recent-arrivals-0.1.2.version.json"
+  ],
+  "engineering": {
+    "state": "pass",
+    "observedAt": "2026-10-13T15:20:18-04:00",
+    "buildKind": "declared-build",
+    "buildCommand": "node tools/build.js",
+    "testCommand": "node --test tests/recent-arrivals.test.cjs"
+  }
+}

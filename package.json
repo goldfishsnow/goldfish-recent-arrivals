@@ -1,0 +1,10 @@
+{
+  "name": "goldfish-recent-arrivals",
+  "version": "0.1.2",
+  "private": true,
+  "description": "记录 Goldfish 启用后新出现的文件。不回填已有文件，不保存正文。",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node --test tests/recent-arrivals.test.cjs"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "goldfish-recent-arrivals",
+  "name": "06.03〔治理〕最近入库",
+  "version": "0.1.2",
+  "minAppVersion": "1.4.0",
+  "description": "记录启用之后新出现的文件，按今天、昨天和更早查看。不扫描已有文件，不保存正文。",
+  "author": "Goldfish",
+  "isDesktopOnly": true
+}
