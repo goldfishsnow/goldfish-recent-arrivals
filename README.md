@@ -1,5 +1,7 @@
 # 最近入库 · Goldfish / Obsidian
 
+> **当前状态：已并入 goldfish-plugins，本仓库只读归档**。以下为历史说明，最新版本见 [goldfish-plugins](https://github.com/goldfishsnow/goldfish-plugins)。
+
 记录插件启用之后新出现的文件，按今天、昨天和更早查看；支持类型筛选、搜索、打开文件和定位文件树。
 
 **插件 ID：`goldfish-recent-arrivals` · 固定版本：`0.1.2` · 显示名：06.03〔治理〕最近入库**
